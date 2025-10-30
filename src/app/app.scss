@@ -1,0 +1,16 @@
+.wrapper-container {
+  display: flex;
+  gap: 16px;
+}
+
+.wrapper.left, .wrapper.right {
+  flex: 1;
+}
+
+.widget {
+  background: #fff;
+  padding: 16px;
+  border-radius: 8px;
+  min-height: 400px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.03);
+}
